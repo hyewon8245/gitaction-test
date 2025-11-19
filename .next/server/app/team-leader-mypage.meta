@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/team-leader-mypage/layout,_N_T_/team-leader-mypage/page,_N_T_/team-leader-mypage"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/team-leader-mypage/__PAGE__",
+    "/team-leader-mypage",
+    "/_index",
+    "/_head"
+  ]
+}

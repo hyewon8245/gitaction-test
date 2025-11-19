@@ -1,0 +1,3 @@
+module.exports=[79956,a=>{"use strict";var b=a.i(87924),c=a.i(72131),d=a.i(50944);function e(){let a=(0,d.useRouter)();return(0,c.useEffect)(()=>{let b=localStorage.getItem("userRole");if(!b)return void a.replace("/login");switch(b.toUpperCase()){case"ADMIN":a.replace("/admin");break;case"HEAD":a.replace("/head-mypage");break;case"LEADER":a.replace("/team-leader-mypage");break;default:a.replace("/member-mypage")}},[a]),(0,b.jsx)("div",{className:"flex min-h-screen items-center justify-center text-muted-foreground",children:(0,b.jsx)("p",{children:"🔄 페이지로 이동 중입니다..."})})}a.s(["default",()=>e])}];
+
+//# sourceMappingURL=app_mypage_page_tsx_e64c7dfc._.js.map

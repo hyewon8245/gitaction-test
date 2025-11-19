@@ -1,0 +1,3 @@
+{
+  "/api/prometheus/route": "app/api/prometheus/route.js"
+}

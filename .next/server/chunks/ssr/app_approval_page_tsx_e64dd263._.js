@@ -1,0 +1,3 @@
+module.exports=[22898,a=>{"use strict";var b=a.i(72131),c=a.i(50944);function d(){let a=(0,c.useRouter)();return(0,b.useEffect)(()=>{let b=localStorage.getItem("userRole");"LEADER"===b?a.replace("/team-leader-approval"):"HEAD"===b||"ADMIN"===b?a.replace("/head-approval"):(alert("승인 권한이 없습니다."),a.replace("/"))},[a]),null}a.s(["default",()=>d])}];
+
+//# sourceMappingURL=app_approval_page_tsx_e64dd263._.js.map

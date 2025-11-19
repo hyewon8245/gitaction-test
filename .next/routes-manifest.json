@@ -1,0 +1,188 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [
+      {
+        "source": "/api/:path*",
+        "destination": "http://localhost:8080/:path*",
+        "regex": "^/api(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+      }
+    ],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/prometheus",
+      "regex": "^/api/prometheus(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/prometheus(?:/)?$"
+    },
+    {
+      "page": "/approval",
+      "regex": "^/approval(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/approval(?:/)?$"
+    },
+    {
+      "page": "/assign-member",
+      "regex": "^/assign\\-member(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/assign\\-member(?:/)?$"
+    },
+    {
+      "page": "/create-vm",
+      "regex": "^/create\\-vm(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/create\\-vm(?:/)?$"
+    },
+    {
+      "page": "/creating-vm",
+      "regex": "^/creating\\-vm(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/creating\\-vm(?:/)?$"
+    },
+    {
+      "page": "/head-approval",
+      "regex": "^/head\\-approval(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/head\\-approval(?:/)?$"
+    },
+    {
+      "page": "/head-mypage",
+      "regex": "^/head\\-mypage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/head\\-mypage(?:/)?$"
+    },
+    {
+      "page": "/install-package",
+      "regex": "^/install\\-package(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/install\\-package(?:/)?$"
+    },
+    {
+      "page": "/installing-package",
+      "regex": "^/installing\\-package(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/installing\\-package(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/member-mypage",
+      "regex": "^/member\\-mypage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/member\\-mypage(?:/)?$"
+    },
+    {
+      "page": "/mypage",
+      "regex": "^/mypage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/mypage(?:/)?$"
+    },
+    {
+      "page": "/package-complete",
+      "regex": "^/package\\-complete(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/package\\-complete(?:/)?$"
+    },
+    {
+      "page": "/package-list",
+      "regex": "^/package\\-list(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/package\\-list(?:/)?$"
+    },
+    {
+      "page": "/package-status",
+      "regex": "^/package\\-status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/package\\-status(?:/)?$"
+    },
+    {
+      "page": "/request-package",
+      "regex": "^/request\\-package(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/request\\-package(?:/)?$"
+    },
+    {
+      "page": "/team-leader-approval",
+      "regex": "^/team\\-leader\\-approval(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/team\\-leader\\-approval(?:/)?$"
+    },
+    {
+      "page": "/team-leader-mypage",
+      "regex": "^/team\\-leader\\-mypage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/team\\-leader\\-mypage(?:/)?$"
+    },
+    {
+      "page": "/vm-status",
+      "regex": "^/vm\\-status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/vm\\-status(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
